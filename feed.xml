@@ -12,9 +12,9 @@
     </image>
     <itunes:image href="https://cdn.jsdelivr.net/gh/art2ficialdesigns/open-door-audio@main/findings-first-cover.jpg"/>
     <language>en-us</language>
-    <itunes:author>Francois Charlot</itunes:author>
+    <itunes:author>Findings First</itunes:author>
     <itunes:owner>
-      <itunes:name>Francois Charlot</itunes:name>
+      <itunes:name>Findings First</itunes:name>
       <itunes:email>thefrancoisdesk@gmail.com</itunes:email>
     </itunes:owner>
     <lastBuildDate>Fri, 01 Jan 2027 12:21:56 GMT</lastBuildDate>
@@ -24,7 +24,7 @@
       <pubDate>Fri, 01 Jan 2027 12:21:56 GMT</pubDate>
       <guid isPermaLink="false">8701a454-5a34-4f5d-9bd2-b362cfedc2a9</guid>
       <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-95b38bfd-bbed-404a-9951-8a7f0461837a.mp3" length="8293988" type="audio/mpeg"/>
-      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:author>Findings First</itunes:author>
       <itunes:duration>8:37</itunes:duration>
     </item>
     <item>
@@ -33,7 +33,7 @@
       <pubDate>Thu, 31 Dec 2026 12:20:26 GMT</pubDate>
       <guid isPermaLink="false">3aa3d067-b720-473a-8c79-f7f1be140e07</guid>
       <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-e750419e-da55-471c-9a35-c161cd85250d.mp3" length="7535972" type="audio/mpeg"/>
-      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:author>Findings First</itunes:author>
       <itunes:duration>7:49</itunes:duration>
     </item>
     <item>
@@ -42,7 +42,7 @@
       <pubDate>Thu, 31 Dec 2026 04:19:21 GMT</pubDate>
       <guid isPermaLink="false">ca0a035f-ed1d-4b1b-8cc3-af3555a2c4dd</guid>
       <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-10a3a994-043b-4571-a0ef-da6eeb09ba7f.mp3" length="10434020" type="audio/mpeg"/>
-      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:author>Findings First</itunes:author>
       <itunes:duration>10:50</itunes:duration>
     </item>
   </channel>
