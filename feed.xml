@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Findings First</title>
+    <link>https://sites.google.com/view/findingsfirst</link>
+    <atom:link href="https://cdn.jsdelivr.net/gh/art2ficialdesigns/open-door-audio@main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Atlas and Jordan walk through the day's science findings, with honest limits traveling with every number.</description>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/art2ficialdesigns/open-door-audio@main/findings-first-cover.jpg</url>
+      <title>Findings First</title>
+      <link>https://sites.google.com/view/findingsfirst</link>
+    </image>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/art2ficialdesigns/open-door-audio@main/findings-first-cover.jpg"/>
+    <language>en-us</language>
+    <itunes:author>Francois Charlot</itunes:author>
+    <itunes:owner>
+      <itunes:name>Francois Charlot</itunes:name>
+      <itunes:email>thefrancoisdesk@gmail.com</itunes:email>
+    </itunes:owner>
+    <lastBuildDate>Fri, 01 Jan 2027 12:21:56 GMT</lastBuildDate>
+    <item>
+      <title>Findings First, Episode 3: Proven, and Still Not Delivered</title>
+      <description>Atlas and Jordan follow one thread through the January 1, 2027 science scan: the last mile between what works and who it reaches. A proven dementia carer sleep program still outside routine care, a two day eye course in Rwanda whose skills lasted ten months, eye drops that beat a screen time rule because children stayed with them, a genetic database where the search rule decides the answer, and a promising toe joint injection that has not yet earned its claims.</description>
+      <pubDate>Fri, 01 Jan 2027 12:21:56 GMT</pubDate>
+      <guid isPermaLink="false">8701a454-5a34-4f5d-9bd2-b362cfedc2a9</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-95b38bfd-bbed-404a-9951-8a7f0461837a.mp3" length="8293988" type="audio/mpeg"/>
+      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:duration>8:37</itunes:duration>
+    </item>
+    <item>
+      <title>Findings First, Episode 2: The Strength Nobody Measured</title>
+      <description>Atlas and Jordan follow one thread through the December 30, 2026 science scan: strength never measured across 22 weight loss reviews, three sleep patterns tied to brain lesions in more than 23,000 adults, a leading hidden hearing loss test that found no signal, two depression sorting signals in women and adolescents, and a new acute pain approval that kept more surgical patients off rescue opioids.</description>
+      <pubDate>Thu, 31 Dec 2026 12:20:26 GMT</pubDate>
+      <guid isPermaLink="false">3aa3d067-b720-473a-8c79-f7f1be140e07</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-e750419e-da55-471c-9a35-c161cd85250d.mp3" length="7535972" type="audio/mpeg"/>
+      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:duration>7:49</itunes:duration>
+    </item>
+    <item>
+      <title>Findings First, Episode 1: Earbuds That Became Hearing Aids</title>
+      <description>Atlas and Jordan walk through the seven findings from the December 30, 2026 science scan: Samsung earbuds that became hearing aids, weight loss drugs that did not add a single step, a pain implant that keeps a daily activity log, a challenger drug's big numbers and fine print, sleep therapy that moved the brain with the symptoms, an immune clock tied to vision loss, and a four year menopause window where risk speeds up.</description>
+      <pubDate>Thu, 31 Dec 2026 04:19:21 GMT</pubDate>
+      <guid isPermaLink="false">ca0a035f-ed1d-4b1b-8cc3-af3555a2c4dd</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1390121574183504/dc678a0a-038a-44e7-a65a-6980c0fed96c/ep-10a3a994-043b-4571-a0ef-da6eeb09ba7f.mp3" length="10434020" type="audio/mpeg"/>
+      <itunes:author>Francois Charlot</itunes:author>
+      <itunes:duration>10:50</itunes:duration>
+    </item>
+  </channel>
+</rss>
